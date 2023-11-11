@@ -4,6 +4,12 @@ Meproc is written in [Melang](https://github.com/Water-Melon/Melang) scripting l
 
 And Melang is derived from a C core library named [Melon](https://github.com/Water-Melon/Melon), so it should be installed at first.
 
+You can pull the built container image to run it.
+
+```bash
+docker pull melonc/meproc
+```
+
 Now, let me show you how to install Melon, Melang and Meproc on UNIX/Linux. If you are a Windows developer, please refer to the Github repository of Melon for more details.
 We will install them with default installation parameters.
 
