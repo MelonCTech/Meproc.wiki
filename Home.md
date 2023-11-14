@@ -18,3 +18,4 @@ Please refer to the following wikis to gradually understand Meproc:
 
 - [Installation](https://github.com/MelonCTech/Meproc/wiki/Installation)
 - [Configuration](https://github.com/MelonCTech/Meproc/wiki/Configuration)
+- [Usage: HTTP APIs](https://github.com/MelonCTech/Meproc/wiki/HTTP-APIs)
