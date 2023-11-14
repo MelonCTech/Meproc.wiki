@@ -12,6 +12,7 @@ Conf = [
         'ip': '127.0.0.1',
         'port': '8606',
     ],
+    'bootstrap_cmd': '',
 ];
 ```
 
@@ -24,5 +25,6 @@ Conf = [
   * `error`
 4. `log_dir` is the path to the directory where the log files are located. This directory contains not only the log file for Meproc (Meproc.log), but also the log files of all task processes' output content.
 5. `web` is used for Ajax requests from the web page to access Meproc. The `ip` and `port` mentioned here are the external IP and port of Meproc.
+6. `bootstrap_cmd` is a script that will be automatically executed when Meproc starts. It can be used to automatically initiate tasks upon Meproc startup.
 
 That's all.
