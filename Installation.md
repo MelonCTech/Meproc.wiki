@@ -10,7 +10,7 @@ You can pull the built container image to run it.
 docker pull melonc/meproc
 ```
 
-Or you can use the following shell to install Melang quickly.
+Or you can use the following shell to install Melon and Melang quickly.
 
 ```bash
 git clone https://github.com/Water-Melon/Melon.git
