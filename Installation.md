@@ -10,8 +10,22 @@ You can pull the built container image to run it.
 docker pull melonc/meproc
 ```
 
-Now, let me show you how to install Melon, Melang and Meproc on UNIX/Linux. If you are a Windows developer, please refer to the Github repository of Melon for more details.
-We will install them with default installation parameters.
+Or you can use the following shell to install Melang quickly.
+
+```bash
+git clone https://github.com/Water-Melon/Melon.git
+cd Melon && ./configure && make && sudo make install
+sudo echo "/usr/local/melon/lib/" >> /etc/ld.so.conf
+sudo ldconfig
+git clone https://github.com/Water-Melon/Melang.git
+cd Melang && ./configure && make all && sudo make install
+```
+
+***
+
+The following content teaches you how to compile and install Melon and Melang with default installation parameters on UNIX/Linux step by step.
+
+If you are a Windows developer, please refer to the Github repository of Melon for more details.
 
 
 ## Step 1. Install Melon
@@ -58,8 +72,8 @@ export LD_LIBRARY_PATH=/path/to/melon/libdir:$LD_LIBRARY_PATH
 ## Step 2. Install Melang
 
 ```bash
-git clone https://github.com/Water-Melon/Melon.git
-cd Melon
+git clone https://github.com/Water-Melon/Melang.git
+cd Melang
 ./configure
 make all
 sudo make install
