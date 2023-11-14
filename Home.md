@@ -13,3 +13,8 @@ Features:
 - Support for collecting output content from task processes.
 - Provide a Web Page for Task Management.
 - The project only needs to pre-install the Melang interpreter, and no more others need to be installed.
+
+Please refer to the following wikis to gradually understand Meproc:
+
+- [Installation](https://github.com/MelonCTech/Meproc/wiki/Installation)
+- [Configuration](https://github.com/MelonCTech/Meproc/wiki/Configuration)
