@@ -14,11 +14,11 @@ Or you can use the following shell to install Melon and Melang quickly.
 
 ```bash
 git clone https://github.com/Water-Melon/Melon.git
-cd Melon && ./configure && make && sudo make install
+cd Melon && ./configure && make && sudo make install && cd ../ && rm -rf Melon
 sudo echo "/usr/local/melon/lib/" >> /etc/ld.so.conf
 sudo ldconfig
 git clone https://github.com/Water-Melon/Melang.git
-cd Melang && ./configure && make all && sudo make install
+cd Melang && ./configure && make all && sudo make install && cd ../ && rm -rf Melang
 ```
 
 ***
