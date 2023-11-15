@@ -28,7 +28,7 @@ All fields of the JSON body are:
 - `group` the optional string field that specifies the running group of the task's processes.
 - `cron` the optional string field that specifies the cron-format expression. This field only takes effect when `type` is `cron`. The default value of this field is `* * * * *`.
 - `interval` the optional integer field that specifies the number of seconds between when the process exits and before it is started again. The default value is `3`.
-- `deps` the optional string array that specifies all tasks on which this task depends. Do not depends on daemon tasks because they are always running, so the new task never be executed.
+- `deps` the optional string array that specifies all tasks on which this task depends.
 
 ## Restart a Task
 ```
