@@ -21,6 +21,24 @@ git clone https://github.com/Water-Melon/Melang.git
 cd Melang && ./configure && make all && sudo make install && cd ../ && rm -rf Melang
 ```
 
+Now, we can start up Meproc.
+
+```bash
+melang Meproc/meproc.m
+```
+
+Or run in background
+
+```bash
+melang -d Meproc/meproc.m
+```
+
+You will see the output of Meproc.
+
+```
+11/10/2023 16:19:12 UTC [INFO]: Listen: 0.0.0.0:8606
+```
+
 ***
 
 The following content teaches you how to compile and install Melon and Melang with default installation parameters on UNIX/Linux step by step.
@@ -89,18 +107,3 @@ git clone https://github.comMelonCTech/Meproc.git
 ```
 
 That's all.
-
-
-## The End
-
-Now, we can start up Meproc.
-
-```bash
-melang Meproc/meproc.m
-```
-
-You will see the output of Meproc.
-
-```
-11/10/2023 16:19:12 UTC [INFO]: Listen: 0.0.0.0:8606
-```
