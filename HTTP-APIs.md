@@ -22,7 +22,7 @@ All fields of the JSON body are:
   * `once` indicates that this task will be started and run only once.
   * `daemon` indicates that the processes of this task will be started and run as daemon processes. Which means each one of these processes will be started up again if it exits expectedly or unexpectedly.
   * `cron` indicates that this is a cron job.
-  * `melang` indicates that this is a melang coroutine task.
+  * `coroutine` indicates that this is a melang coroutine task.
 - `cmd`: the required string field that specifies the melang script file path (if `type` is `melang`) or the shell command that task processes will execute.
 - `replica` the required integer field that specifies how many processes of this task.
 - `user` the optional string field that specifies the running user of the task's processes.
